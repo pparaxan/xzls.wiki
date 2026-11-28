@@ -8,31 +8,6 @@ An import like `@import("../geometry.zig")` names a relative file. An import lik
 `@import("webgpu")` names a module supplied by the build configuration. XZLS needs
 the build's module mapping to understand that second form.
 
-## Editing build.zig.zon
-
-ZON resembles a Zig initializer rather than JSON: fields use `.name = value` syntax.
-XZLS offers supported package-field completions and hover explanations. In the
-current implementation these include:
-
-| Field | What it describes |
-| --- | --- |
-| `name` | The package's name, written as a suitable enum literal. |
-| `version` | The package's semantic-version string. |
-| `fingerprint` | Package identity information; use a valid value from the compiler's package workflow. |
-| `minimum_zig_version` | The package's minimum compatible Zig version. |
-| `dependencies` | Named packages needed by the build. |
-| `paths` | Files/directories included in the package. |
-| Dependency `url` | Where a remote dependency is obtained. |
-| Dependency `hash` | The expected package-content hash. |
-| Dependency `path` | A local dependency path. |
-| Dependency `lazy` | Whether fetching is deferred until requested by the build. |
-
-Completions preserve the surrounding dot/initializer context in supported cases.
-Inserted example names, versions, paths and hashes still need to be replaced with
-real package data. A snippet's example version is not XZLS's runtime requirement.
-The server does not silently add a dependency to the package just because you typed
-an unknown symbol elsewhere.
-
 ## How XZLS learns a build
 
 XZLS communicates with Zig's build system and loads the resulting module graph.
