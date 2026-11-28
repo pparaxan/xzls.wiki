@@ -25,4 +25,3 @@
 - [Ignoring checks](Ignoring-Checks)
 - [Every extension setting](Editor-Settings-Reference)
 - [Troubleshooting](Troubleshooting)
-- [Known limits and removed features](Known-Limits)
