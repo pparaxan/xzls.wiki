@@ -1,5 +1,6 @@
 <div align="center">
 <img src="https://github.com/pparaxan/xzls/raw/master/.github/logo.svg" width=512>
+</div>
 
 Wow, you actually decided to try out xzls, christ—you know you've just joined the dark side, right?
 Like—the entire Zig community hates you now... ~~Least you can code in peace now~~.
