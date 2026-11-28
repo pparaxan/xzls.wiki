@@ -54,6 +54,5 @@ handles the advanced `xzls.viewMemoryLayout` command and `xzls/viewMemoryLayout`
 request. An integration can expose those explicitly; the standard editor UI need
 not provide a menu item for them.
 
-See [server commands](Server-Commands-and-Protocol) for their inputs/results. There
-is no current package-graph inspection command and no automatic “insert layout/value
+There is no current package-graph inspection command and no automatic “insert layout/value
 comment” action to rely on.

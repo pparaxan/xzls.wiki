@@ -27,7 +27,7 @@ first if you want an easy point to compare against.
 
 Other editors need an integration for the custom command/request. The server accepts
 a combined `query`, or separate `pattern` and `replacement` fields. An optional `uri`
-restricts the request to one document. See [the protocol reference](Server-Commands-and-Protocol).
+restricts the request to one document.
 
 ## What matching can understand
 

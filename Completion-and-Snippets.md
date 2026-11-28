@@ -72,7 +72,7 @@ error names without requiring you to type the complete `error.` prefix.
 
 Optional values can expose the unwrap operator `?`; pointer values can expose `*`.
 Those operators are not arbitrary fields. Unwrapping an empty optional can fail,
-and dereferencing a pointer requires it to point to valid memory. See [the glossary](Glossary).
+and dereferencing a pointer requires it to point to valid memory.
 
 ## Declaration snippets
 

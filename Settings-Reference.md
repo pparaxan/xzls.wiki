@@ -451,7 +451,6 @@ Example flat JSON:
 }
 ```
 
-Related guide: [known limits](Known-Limits).
 
 ## `prefer_ast_check_as_child_process`
 
@@ -505,7 +504,7 @@ Example flat JSON:
 }
 ```
 
-Related guide: [installation](Installation).
+Related guide: [troubleshooting](Troubleshooting).
 
 ## `zig_exe_path`
 
@@ -523,7 +522,7 @@ Example flat JSON:
 }
 ```
 
-Related guide: [installation](Installation).
+Related guide: [troubleshooting](Troubleshooting).
 
 ## `global_cache_path`
 

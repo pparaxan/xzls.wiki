@@ -104,5 +104,4 @@ the editor's ordinary **source.fixAll** integration. The `force_autofix` option 
 a compatibility workaround using save-time LSP requests; it is not a reason to
 accept transformations you have not reviewed.
 
-See [diagnostics](Diagnostics-and-Checks) to understand why an action appears and
-[known limits](Known-Limits) for unsupported refactorings.
+See [diagnostics](Diagnostics-and-Checks) to understand why an action appears.

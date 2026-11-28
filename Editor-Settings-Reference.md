@@ -2,7 +2,7 @@
 
 These are the settings contributed by the current XZLS VS Code extension. They are not all keys to paste into `xzls.json`. Keys beginning with `zig.xzls` belong in VS Code settings; the server receives corresponding flat options where applicable. The installed extension version can differ from this source.
 
-For project rules shared across editors, use [project configuration](Project-Configuration). For executable discovery and setup, see [editor setup](Editor-Setup).
+For project rules shared across editors, use [project configuration](Project-Configuration).
 
 
 ## `zig.path`
